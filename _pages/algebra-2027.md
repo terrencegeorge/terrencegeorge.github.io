@@ -28,16 +28,30 @@ nav: false
 
 <h2 id="homework">Homework</h2>
 
-{% assign homework = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/algebra-2027-homework/'" | where: "extname", ".pdf" | sort: "name" %}
-{% if homework.size > 0 %}
-<ul>
-  {% for sheet in homework %}
-  <li><a href="{{ sheet.path | relative_url | escape }}">{{ sheet.basename | replace: '--', ' — ' | replace: '-', ' ' | replace: '_', ' ' | escape }}</a> (PDF)</li>
-  {% endfor %}
-</ul>
-{% else %}
-<p>Homework sheets and due dates will appear here.</p>
-{% endif %}
+{% assign homework = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/algebra-2027-homework/'" | where: "extname", ".pdf" | sort: "path" %}
+<table class="table table-sm" aria-label="Homework and deadlines" style="color: inherit;">
+  <thead><tr><th scope="col">Homework</th><th scope="col">Deadline</th></tr></thead>
+  <tbody>
+    {% for sheet in homework %}
+      {% assign parts = sheet.path | remove_first: '/assets/pdf/algebra-2027-homework/' | split: '/' %}
+      {% assign fields = sheet.basename | split: '--Due-' %}
+      {% assign title = fields | first %}
+      {% assign key = title %}
+      {% if parts.size > 1 %}
+        {% assign key = parts | first %}
+        {% unless title == key %}{% assign title = key | append: ' — ' | append: title %}{% endunless %}
+      {% endif %}
+      {% assign file_date = fields[1] | default: '' | replace: '-', ' ' | replace: '_', ' ' %}
+      {% assign deadline = site.data.algebra_2027_deadlines[key] | default: file_date %}
+      <tr>
+        <td><a href="{{ sheet.path | relative_url | escape }}">{{ title | replace: '-', ' ' | replace: '_', ' ' | escape }}</a> (PDF)</td>
+        <td>{{ deadline | default: '—' | escape }}</td>
+      </tr>
+    {% else %}
+      <tr><td colspan="2">No homework has been posted yet.</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
 
 <h2 id="grading">Grading scheme</h2>
 

@@ -1,0 +1,5 @@
+# Use the homework folder name or the PDF name before .pdf or --Due-.
+# A date here overrides the filename and lets you extend a deadline without renaming the PDF.
+# For example, replace the empty quotes below with "Monday, 18 January, 11:00 am".
+# Add one line per homework. Keep each date in quotes.
+Homework-01: ""
