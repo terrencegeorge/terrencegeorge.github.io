@@ -11,8 +11,6 @@ nav: false
 **First class** Monday, 4 January 2027  
 **Location** TBD
 
-[Homework](#homework) · [Grading scheme](#grading) · [Books](#books) 
-
 <h2 id="lecture-notes">Lecture notes</h2>
 
 {% assign notes = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/algebra-2027/'" | where: "extname", ".pdf" | sort: "name" %}
