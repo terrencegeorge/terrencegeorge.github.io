@@ -61,6 +61,8 @@ Letter grades follow the cutoffs from [Nishant Chandgotia’s 2026 Algebra cours
   </tbody>
 </table>
 
+I reserve the right to modify the grading scheme, but no change will lower any student’s final grade.
+
 <h2 id="books">Books</h2>
 
 - Serge Lang, *[Algebra](https://link.springer.com/book/10.1007/978-1-4613-0041-0)*, third edition. Springer.
