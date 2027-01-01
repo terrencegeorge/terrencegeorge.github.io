@@ -11,7 +11,7 @@ nav: false
 **First class** Monday, 4 January 2027  
 **Location** TBD
 
-[Homework](#homework) · [Grading scheme](#grading) · [Books](#books) · [Academic calendar](https://www.math.tifrbng.res.in/en/academic/academic-calendar)
+[Homework](#homework) · [Grading scheme](#grading) · [Books](#books) 
 
 <h2 id="lecture-notes">Lecture notes</h2>
 
@@ -23,12 +23,12 @@ nav: false
   {% endfor %}
 </ul>
 {% else %}
-<p>Notes for individual lectures will appear here as they become available.</p>
+<p>Lecture notes will appear here as they become available.</p>
 {% endif %}
 
 <h2 id="homework">Homework</h2>
 
-You are encouraged to collaborate on homework, but you must write up your own solutions. On each submission, list the names of everyone you worked with.
+You are encouraged to collaborate on homework, but you must write up your own solutions and mention everyone you worked with.
 
 {% assign homework = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/algebra-2027-homework/'" | where: "extname", ".pdf" | sort: "path" %}
 <table class="table table-sm" aria-label="Homework and deadlines" style="color: inherit;">
@@ -59,11 +59,7 @@ You are encouraged to collaborate on homework, but you must write up your own so
 
 **20% homework** · **10% quizzes** · **30% midterm** · **40% final exam**
 
-There will be six in-class quizzes. We will drop your lowest score and count the other five equally.
-
-Solutions to bonus problems can improve your combined homework and midterm score.
-
-Letter grades follow the cutoffs from [Nishant Chandgotia’s 2026 Algebra course](https://nishantchandgotia.github.io/Teaching/2026_TIFR_January/Algebra.html).
+There will be six in-class quizzes. The lowest quiz score will be dropped.
 
 <table class="table table-sm" aria-label="Letter grades by marks out of 100" style="color: inherit; max-width: 32rem;">
   <thead>
