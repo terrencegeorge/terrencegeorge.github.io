@@ -11,20 +11,7 @@ nav: false
 **First class** Monday, 4 January 2027  
 **Location** TBD
 
-[Homework](#homework) · [Lecture notes](#lecture-notes) · [Grading scheme](#grading) · [Books](#books) · [Academic calendar](https://www.math.tifrbng.res.in/en/academic/academic-calendar)
-
-<h2 id="homework">Homework</h2>
-
-{% assign homework = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/algebra-2027-homework/'" | where: "extname", ".pdf" | sort: "name" %}
-{% if homework.size > 0 %}
-<ul>
-  {% for sheet in homework %}
-  <li><a href="{{ sheet.path | relative_url | escape }}">{{ sheet.basename | replace: '--', ' — ' | replace: '-', ' ' | replace: '_', ' ' | escape }}</a> (PDF)</li>
-  {% endfor %}
-</ul>
-{% else %}
-<p>Homework sheets and due dates will appear here.</p>
-{% endif %}
+[Homework](#homework) · [Grading scheme](#grading) · [Books](#books) · [Academic calendar](https://www.math.tifrbng.res.in/en/academic/academic-calendar)
 
 <h2 id="lecture-notes">Lecture notes</h2>
 
@@ -39,9 +26,24 @@ nav: false
 <p>Notes for individual lectures will appear here as they become available.</p>
 {% endif %}
 
+<h2 id="homework">Homework</h2>
+
+{% assign homework = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/algebra-2027-homework/'" | where: "extname", ".pdf" | sort: "name" %}
+{% if homework.size > 0 %}
+<ul>
+  {% for sheet in homework %}
+  <li><a href="{{ sheet.path | relative_url | escape }}">{{ sheet.basename | replace: '--', ' — ' | replace: '-', ' ' | replace: '_', ' ' | escape }}</a> (PDF)</li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>Homework sheets and due dates will appear here.</p>
+{% endif %}
+
 <h2 id="grading">Grading scheme</h2>
 
-**30% homework** · **30% midterm** · **40% final exam**
+**20% homework** · **10% quizzes** · **30% midterm** · **40% final exam**
+
+There will be six in-class quizzes. We will drop your lowest score and count the other five equally.
 
 Solutions to bonus problems can improve your combined homework and midterm score.
 
