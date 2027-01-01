@@ -28,7 +28,7 @@ nav: false
 
 <h2 id="homework">Homework</h2>
 
-You are encouraged to collaborate on homework, but you must write up your own solutions.
+You are encouraged to collaborate on homework, but you must write up your own solutions. On each submission, list the names of everyone you worked with.
 
 {% assign homework = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/algebra-2027-homework/'" | where: "extname", ".pdf" | sort: "path" %}
 <table class="table table-sm" aria-label="Homework and deadlines" style="color: inherit;">
