@@ -50,9 +50,9 @@ The provisional breakdown is **30% assignments and recitation**, **30% midterm**
 
 ## Books
 
-- Serge Lang, [*Algebra*](https://link.springer.com/book/10.1007/978-1-4613-0041-0), third edition. Springer.
-- Paolo Aluffi, [*Algebra: Chapter 0*](https://doi.org/10.1090/gsm/104). American Mathematical Society.
-- Michael Artin, [*Algebra*](https://www.pearson.com/en-us/subject-catalog/p/algebra-classic-version/P200000006078), second edition. Pearson.
+- Serge Lang, *[Algebra](https://link.springer.com/book/10.1007/978-1-4613-0041-0)*, third edition. Springer.
+- Paolo Aluffi, *[Algebra: Chapter 0](https://bookstore.ams.org/gsm-104/)*. American Mathematical Society.
+- Michael Artin, *[Algebra](https://www.pearson.com/en-us/subject-catalog/p/algebra-classic-version/P200000006078)*, second edition. Pearson.
 
 <h2 id="lecture-notes">Lecture notes</h2>
 
