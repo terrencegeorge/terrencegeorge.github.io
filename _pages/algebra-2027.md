@@ -28,6 +28,8 @@ nav: false
 
 <h2 id="homework">Homework</h2>
 
+You are encouraged to collaborate on homework, but you must write up your own solutions.
+
 {% assign homework = site.static_files | where_exp: "file", "file.path contains '/assets/pdf/algebra-2027-homework/'" | where: "extname", ".pdf" | sort: "path" %}
 <table class="table table-sm" aria-label="Homework and deadlines" style="color: inherit;">
   <thead><tr><th scope="col">Homework</th><th scope="col">Deadline</th></tr></thead>
